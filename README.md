@@ -92,7 +92,7 @@ The analysis shows that focusing on high-value customers is essential for maximi
 
 ---
 
-## 🔗 Project Links
+## 🔗  Links
 
 * 📊 Tableau Link: (https://public.tableau.com/app/profile/rayan.ra4401/vizzes)
 
